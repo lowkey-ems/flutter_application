@@ -1,0 +1,3 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      866     758     866       8548  cons0     197108 11:13:53 /usr/bin/PS
+      758       1     758      16000  cons0     197108 11:13:40 /usr/bin/bash

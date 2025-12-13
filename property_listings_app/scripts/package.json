@@ -1,0 +1,8 @@
+﻿{
+  "name": "seed-scripts",
+  "version": "1.0.0",
+  "description": "Seed scripts for Property Listings",
+  "scripts": {
+    "seed": "node seed.js"
+  }
+}
